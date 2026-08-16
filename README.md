@@ -1,3 +1,5 @@
+
+
 # This is a repository for IUT AICUP 2021 that I made public
 
 ## Instructions
@@ -11,4 +13,4 @@
 
 - in the local run, the kernel, client communication is by kernel calling the `communicate()` method of `Controller` class in `dummy.py`.
 
-- in the `main` run, kernel, client communication is via standard I/O.
+- in the `main` run, kernel, client communication is via standard I/O (`stdin` for messages from the kernel and `stdout` for responses from the agent).
